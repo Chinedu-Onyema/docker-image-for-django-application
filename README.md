@@ -27,8 +27,6 @@ Finally, you will master GitOps with Argo CD and automate continuous deployment/
 ### INTRODUCTION
 In this phase, we will get started with the Django framework by setting up a Python environment, creating a new Django project structure (portfolio), understanding key configurations (settings.py, urls.py, manage.py), building a custom app (website), handling basic HTTP responses, and rendering a static HTML portfolio complete with CSS stylesheets and assets.
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/dqlvzb?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/SbO1XAPduZw
 
 1) Initial Setup via GitHub Codespaces.
@@ -151,8 +149,6 @@ In this phase, you will learn how to optimize and secure your containerized Djan
 
 In this phase, you will separate your build dependencies from your final execution environment, strip away unnecessary operating system shells and utilities to minimize attack surfaces, securely copy installed Python packages (/root/.local) and application source code into the distroless layer, configure environment variables (PATH and PYTHONPATH), and build a lightweight, production-ready container image.
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/ajcbrg?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/GWAzzeYyqdM
 
 1) Setup Dependencies.
@@ -214,8 +210,6 @@ In this phase, you will master Kubernetes core networking concepts by deploying 
 
 You will configure multi-replica Deployments with auto-healing capabilities, establish service discovery using Pod labels and selectors, implement internal routing via ClusterIP, expose applications externally using NodePort and LoadBalancer services (alongside Minikube tunneling), route traffic using Kubernetes Ingress rules and the NGINX Ingress controller, and perform real-time packet inspection and observability using Kubeshark.
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/cmlyr?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/P6_RC3kR6Ww
 
 1) Start Minikube.
@@ -344,8 +338,6 @@ You will authenticate CLI sessions via OpenShift tokens, push container images d
 
 Moving from Minikube to a production Red Hat OpenShift cluster requires stricter security and specific workflow changes, including authenticating with OpenShift's internal image registry.
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/gpumwm?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/nSe7111hMIU
 
 
@@ -500,8 +492,6 @@ In this phase, you will implement a declarative, automated Continuous Delivery u
 
 You will provision Argo CD within a dedicated Minikube namespace (argocd), expose the Argo CD API server (argocd-server) via NodePort services, retrieve and decode administrative secrets for UI access, build Git-commit-tagged distroless images to enforce dynamic image tracking in manifest files, automate authentication via GitHub Personal Access Tokens (PAT), and register declarative application synchronization rules using both the Argo CD Web UI and the Argo CD CLI (argocd app create).
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/gpyguj?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/b2FSwqro_4s
 
 1) Install Argo CD in Minikube.
@@ -668,8 +658,6 @@ In this phase, you will design and execute a fully automated, hands-off Continuo
 
 You will replace manual deployment steps with an automated bash automation script (deploy.sh), build and push Git-SHA-tagged container images directly to Docker Hub (DOCKERHUB_USERNAME/portfolio-website:TAG), manage workflow authentication using encrypted GitHub Repository Secrets (DOCKERHUB_USERNAME, DOCKERHUB_TOKEN), configure workflow elevated write permissions (GITHUB_TOKEN), and automatically trigger deployment manifest updates (django_deployment.yml) that Argo CD detects and continuously syncs to active Kubernetes workloads.
 
-##### ACCESS PROJECT MATERIALS HERE
-##### PDF GUIDE: https://onyemachine.gumroad.com/l/fbxves?wanted=true
 ##### WATCH VIDEO WALKTHROUGH HERE: https://youtu.be/mjSw4C3A6gg
 
 
